@@ -121,7 +121,7 @@ Member	Role
 Abeer	Game Designer & Developer
 Sawab	Game Designer & Developer
 Ibrahim	Game Designer & UI Designer
-🎥 Gameplay Video
+Gameplay Video
 
 Watch the demo:
-https://drive.google.com/file/d/116IBTJbnhPKtMQGVczaKNLs2W9gqe3C6/view?usp=drive_link
+https://drive.google.com/drive/folders/1GhEdIohWgDCvxJQY06-AxUaDi-z7cZ5V?usp=sharing
